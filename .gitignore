@@ -1,0 +1,10 @@
+# .gitignore
+# Exclude all public artifacts and secret files from version control
+public/*
+private/real_master.hex
+private/*.zip
+private/*.png
+private/*.pcap
+private/*.raw
+*.pyc
+__pycache__/
