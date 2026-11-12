@@ -6,5 +6,7 @@ private/*.zip
 private/*.png
 private/*.pcap
 private/*.raw
+private/client.keylog
+private/client_out.html
 *.pyc
 __pycache__/
